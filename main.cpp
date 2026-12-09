@@ -1,5 +1,7 @@
-/*Creating game board*/
+#include <iostream>
+using namespace std;
 
+/*Creating game board*/
 let board = [
     ['','',''],
     ['','',''],
@@ -27,9 +29,11 @@ function draw()
     for (let i = 0, i < 3; i++)
     {
         for (let j = 0; j < 3; j++)
-        {
-            let spot = board[i][j];
-            text(spot, x, y);
-        }
+            let x = w * i;
+        let y = h * j;
+        let spot = board[i][j];
+        textSize(32);
+        text(spot, x, y);
     }
+}
 }
