@@ -21,10 +21,15 @@ function setup()
 function draw()
 {
     background(220);
+    let w = width / 3;
+    let h = height / 3;
+
     for (let i = 0, i < 3; i++)
     {
         for (let j = 0; j < 3; j++)
         {
+            let spot = board[i][j];
+            text(spot, x, y);
         }
     }
 }
